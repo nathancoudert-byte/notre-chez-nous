@@ -1,0 +1,10 @@
+name = "notre-chez-nous"
+pages_build_output_dir = "public"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "6d63d15b1d6e437caa603f0eb76c9ad3"
+
+[ai]
+binding = "AI"
